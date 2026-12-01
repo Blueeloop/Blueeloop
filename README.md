@@ -1,6 +1,17 @@
 Data Analyst & ML Practitioner | R • Python • SQL <br>
 Interested in predictive modeling, data visualization, and end-to-end analytics workflows that turn raw data into meaningful insights.
 
+## Featured projects
+
+Selected end-to-end analyses; each repository has a README, reproducible scripts and a published dashboard where applicable.
+
+- [Immunization Coverage: Nigeria vs Africa](https://github.com/Blueeloop/Immunization-Coverage-Nigeria-vs-Africa) - WUENIC trends plus DHS state and equity views.
+- [Mapping Health Facility Access](https://github.com/Blueeloop/Mapping-Health-Facility-Access) - GRID3 facilities, WorldPop population and LGA access gaps.
+- [Nigerian Banking Sector Health Check](https://github.com/Blueeloop/Nigerian-Banking-Sector-Health-Check) - CBN capital, liquidity and asset-quality dashboard.
+- [Nigeria Inflation & Cost-of-Living Pulse](https://github.com/Blueeloop/Nigeria-Inflation-Cost-Of-Living-Pulse) - NBS CPI cleaning, contributions and dashboard.
+- [Nigeria vs Peers: 25 Years of Growth](https://github.com/Blueeloop/Nigeria-vs-Peers-25-Years-of-Growth) - World Bank WDI comparison.
+- [What Do Tech Workers Earn?](https://github.com/Blueeloop/Tech-Worker-Salary-Benchmark) - Stack Overflow pay with a Nigeria PPP adjustment.
+
 ## Connect with me:
 [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/blueeloop) 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@blueeloop)
